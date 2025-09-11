@@ -1,0 +1,14 @@
+Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+Python cache
+pycache/
+*.pyc
+
+Data files
+*.csv
+*.xlsx
+Data & Resources/
+System files
+.DS_Store
+Thumbs.db
