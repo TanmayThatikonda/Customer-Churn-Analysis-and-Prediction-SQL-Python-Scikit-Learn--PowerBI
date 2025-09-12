@@ -1,4 +1,4 @@
-# Telecom Customer Churn Analysis and Prediction
+# Customer Churn Analysis and Prediction
 
 This project provides an end-to-end analysis of customer churn for a fictional telecommunications company. It involves data extraction using SQL, in-depth analysis and predictive modeling with Python, and visualization through an interactive Power BI dashboard.
 
